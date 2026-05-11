@@ -28,7 +28,7 @@ const optionEntries = computed(() => Object.entries(props.question.options))
 
 <template>
   <v-card class="question-card" elevation="5">
-    <v-card-text>
+    <v-card-text class="question-card-body">
       <div class="question-topline">
         <v-chip color="primary" variant="tonal">
           Pregunta {{ currentIndex + 1 }} de {{ total }}
@@ -47,7 +47,7 @@ const optionEntries = computed(() => Object.entries(props.question.options))
         class="my-5"
       />
 
-      <h2>{{ question.question }}</h2>
+      <h2 class="question-title">{{ question.question }}</h2>
 
       <v-radio-group
         :model-value="selectedAnswer"
